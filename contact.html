@@ -110,92 +110,15 @@
         <h2 style="margin-top:1.1rem">Send us<br>the details</h2>
         <span class="slab"></span>
 
-        <!-- FORM ACTION IS INTENTIONALLY EMPTY.
-             Set action="https://..." (and method="POST") to your form handler —
-             Formspree, Netlify Forms, your CRM endpoint, etc. Until then the
-             script in assets/js/main.js validates the fields and tells the
-             visitor to call instead of silently losing the enquiry. See README. -->
-        <form class="form" data-estimate-form novalidate style="margin-top:2.25rem">
-          <div class="form__row">
-            <div class="field">
-              <label for="name">Name <span class="req">*</span></label>
-              <input type="text" id="name" name="name" autocomplete="name" required>
-              <span class="field__error"></span>
-            </div>
-            <div class="field">
-              <label for="phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
-              <span class="field__error"></span>
-            </div>
-          </div>
+        <div class="jotform-embed" style="margin-top:2.25rem">
+          <script type="text/javascript" src="https://form.jotform.com/jsform/263405062051041"></script>
+        </div>
 
-          <div class="form__row">
-            <div class="field">
-              <label for="email">Email <span class="req">*</span></label>
-              <input type="email" id="email" name="email" autocomplete="email" required>
-              <span class="field__error"></span>
-            </div>
-            <div class="field">
-              <label for="city">Property city <span class="req">*</span></label>
-              <input type="text" id="city" name="city" autocomplete="address-level2" required>
-              <span class="field__error"></span>
-            </div>
-          </div>
-
-          <div class="form__row">
-            <div class="field">
-              <label for="foundation">Foundation type</label>
-              <select id="foundation" name="foundation">
-                <option value="">Not sure</option>
-                <option>Slab on grade</option>
-                <option>Crawlspace</option>
-                <option>Basement</option>
-                <option>Pilings / elevated</option>
-              </select>
-              <span class="field__error"></span>
-            </div>
-            <div class="field">
-              <label for="service">What do you need?</label>
-              <select id="service" name="service">
-                <option value="">I am not sure yet</option>
-                <option>Foundation repair or settlement</option>
-                <option>Helical piers</option>
-                <option>Crawlspace encapsulation</option>
-                <option>Crawlspace drainage or water</option>
-                <option>Sagging or uneven floors</option>
-                <option>Exterior drainage / French drains</option>
-                <option>Commercial or multi-property</option>
-              </select>
-              <span class="field__error"></span>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="message">What are you seeing? <span class="req">*</span></label>
-            <textarea id="message" name="message" required
-              placeholder="Cracks and where they are, floors that slope or bounce, water under the house, how long it has been going on, whether anything changed after a storm."></textarea>
-            <span class="field__error"></span>
-          </div>
-
-          <label class="checkbox">
-            <input type="checkbox" name="sms_consent" value="yes">
-            <span>You can send me text messages about this enquiry.</span>
-          </label>
-
-          <div class="btn-row" style="margin-top:0.5rem">
-            <button class="btn" type="submit">Request My Free Inspection</button>
-          </div>
-
-          <p class="form__status" data-form-status role="status" aria-live="polite">
-            We read every message and get back to you as quickly as we can.
-          </p>
-
-          <p class="form__note">
-            Photographs help a great deal. If you have pictures of the cracks, the
-            floors or the crawlspace, email them across and we will often be able to
-            tell you something useful before we even arrive.
-          </p>
-        </form>
+        <p class="form__note">
+          Photographs help a great deal. If you have pictures of the cracks, the
+          floors or the crawlspace, email them across and we will often be able to
+          tell you something useful before we even arrive.
+        </p>
       </div>
 
       <div data-reveal>

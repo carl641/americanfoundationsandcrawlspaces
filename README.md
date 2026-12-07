@@ -32,25 +32,14 @@ also marked with an HTML comment at each occurrence.
 |---|---|---|
 | **Email address** | `project@americanfoundationsandcrawlspaces.com` | Footer on every page, contact page, JSON-LD |
 | **Office hours** | Mon–Fri 8:00am–5:00pm, Sat/Sun closed | `contact.html` |
-| **Form handler** | `<form>` has no `action` | `contact.html` |
 | **Domain** | `www.americanfoundationsandcrawlspaces.com` | `<link rel="canonical">`, `og:url`, `sitemap.xml`, `robots.txt`, JSON-LD |
 | **Business address** | None — the old Pensacola address was removed | Add the real street address as a `PostalAddress` (plus `geo`) to the business JSON-LD in `index.html`, and to `provider` on each service page |
 
-### Connecting the contact form
+### Contact form
 
-`contact.html` has a fully built, validated form with no `action` attribute. As
-shipped, `assets/js/main.js` validates the fields and then tells the visitor to
-call instead — so no enquiry is ever silently lost. To go live, point it at a
-handler:
-
-```html
-<form class="form" data-estimate-form novalidate
-      action="https://formspree.io/f/YOURID" method="POST">
-```
-
-Anything that accepts a normal POST works: Formspree, Netlify Forms
-(`data-netlify="true"`), Basin, your CRM's endpoint, or a PHP script. Once
-`action` is set, the JS stops intercepting and lets the browser submit normally.
+The inspection request form on `contact.html` is a Jotform embed
+(`https://form.jotform.com/jsform/263405062051041`). Submissions, notification
+emails and field changes are managed in Jotform, not in this repository.
 
 ### Content still to supply
 
@@ -105,7 +94,7 @@ photos.
 | `exterior-drainage.html` | French drains and exterior drainage for standing water in the yard |
 | `concrete-lifting.html` | Hidden for now (noindex, unlinked, not in sitemap) — concrete lifting paused |
 | `service-areas.html` | Mobile and Baldwin County (AL) coverage |
-| `contact.html` | Free inspection request form |
+| `contact.html` | Free inspection request form (Jotform embed) |
 
 ## Content rules from the owner
 
